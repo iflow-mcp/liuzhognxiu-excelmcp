@@ -1,11 +1,10 @@
 {
-  "name": "ExcelHelper",
+  "name": "@iflow-mcp/liuzhognxiu-excelhelper",
   "version": "0.1.0",
   "description": "SSR",
-  "private": true,
   "type": "module",
   "bin": {
-    "ExcelHelper": "./build/index.js"
+    "iflow-mcp_liuzhognxiu-excelhelper": "./build/index.js"
   },
   "files": [
     "build"
